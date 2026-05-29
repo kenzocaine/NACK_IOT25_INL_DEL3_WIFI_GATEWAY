@@ -1,0 +1,6 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig.old
+
+# VS Code
+.vscode/
